@@ -1,1 +1,1 @@
-//
+It is server virtualisation with different virtual servers hosted on a physical server. The choice of the virtualization platform for these vServer depends on the physical server’s OS.
