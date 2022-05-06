@@ -1,9 +1,9 @@
 Different automation technologies and programming languages that can be used to automate the config and deployment of GRE tunnel.
 
-# Programming language:
-Python since it is the most used programming language for network programming and thus it has the most libraries with big communities that could have other programming language. It is the most adapted language to write scripts to automate network configuration. It is only installed on most OS.
+# Programming language
+Python is the most used programming language for network programming and thus it has the most libraries with big communities that could have other programming language. It is the most adapted language to write scripts to automate network configuration. It is only installed on most OS.
 
-# Automation technologies:
+# Automation technologies
 Each router operation system has different automation technologies available. Either via an API, a guestshell or a programming library. However, there is one that sort du lot. Netmiko is an open-source Python library that is widely used to simplify network configuration scripts. It has a important community. And this library supports all 3 of the routers OS that are used in this project. That gives the opportunity to only use one technology to automate the configuration of the 3 types of routers.
 
 
